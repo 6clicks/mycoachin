@@ -1,0 +1,7 @@
+/* Aperçu dans l'éditeur : la Bannière « À gratter » s'affiche en noir et blanc. */
+.wp-block-cover.is-style-a-gratter .wp-block-cover__image-background{filter:grayscale(1) contrast(1.08) brightness(.72)}
+.wp-block-cover.is-style-a-gratter::before{
+	content:"À gratter";position:absolute;top:10px;right:10px;z-index:3;
+	padding:3px 9px;font:12px/1.4 sans-serif;color:#f5f3ef;
+	background:rgba(14,14,14,.85);border:1px solid #c4ae7d;pointer-events:none;
+}

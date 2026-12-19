@@ -1,0 +1,76 @@
+/*
+Theme Name:        My Coach'in
+Theme URI:         https://www.mycoachin.ch
+Description:       Thème bloc du studio My Coach'in — noir mat et champagne.
+Author:            6clicks
+Author URI:        https://6clicks.ch
+Version:           1.0.0
+Requires at least: 6.4
+Tested up to:      6.9
+Requires PHP:      7.4
+License:           GPL-2.0-or-later
+Text Domain:       mycoachin
+*/
+
+/* Les couleurs, typos et espacements sont dans theme.json.
+   Ici : seulement ce que theme.json ne sait pas faire. */
+
+:root{--mc-or:var(--wp--preset--color--or);--mc-ligne:rgba(196,174,125,.35)}
+
+/* ---------- En-tête ---------- */
+.site-header{
+	position:relative;z-index:20;gap:var(--wp--preset--spacing--40);
+	padding:var(--wp--preset--spacing--30) var(--wp--preset--spacing--50);
+	background:var(--wp--preset--color--noir);
+}
+/* Logo provisoire : cadre doré + nom, en attendant le SVG du logo. */
+.site-header .wp-block-site-title a{display:inline-flex;align-items:center;gap:12px;text-decoration:none}
+.site-header .wp-block-site-title a::before{content:"";width:32px;height:32px;border:2px solid var(--mc-or);flex:none}
+.site-header .wp-block-navigation{margin-left:auto}
+.site-header .wp-block-navigation a{text-decoration:none}
+.site-header .wp-block-navigation a:hover{color:var(--mc-or)}
+
+/* En-tête posé sur l'image de l'accueil.
+   pointer-events:none : on peut gratter l'image sous l'en-tête ; liens et boutons restent cliquables. */
+.site-header--overlay{position:absolute;inset:0 0 auto;background:transparent;pointer-events:none}
+.site-header--overlay :is(a,button,.wp-block-navigation__responsive-container){pointer-events:auto}
+.admin-bar .site-header--overlay{top:var(--wp-admin--admin-bar--height,32px)}
+.home .wp-site-blocks,.page-template-front-page .wp-site-blocks{position:relative}
+/* Pas d'espace entre l'en-tête superposé et l'image. */
+.wp-site-blocks > :has(> .site-header--overlay) + *{margin-block-start:0}
+.wp-site-blocks > :has(> .site-header--overlay) + main > .wp-block-post-content > :first-child{margin-block-start:0}
+
+/* Menu mobile en plein écran, noir. */
+.wp-block-navigation__responsive-container.is-menu-open{background:var(--wp--preset--color--noir)!important;color:var(--wp--preset--color--blanc-casse)!important}
+
+/* ---------- Boutons ---------- */
+.wp-block-button.is-style-outline .wp-block-button__link{background:transparent;color:var(--mc-or);border:1px solid var(--mc-or)}
+.wp-block-button.is-style-outline .wp-block-button__link:hover{background:var(--mc-or);color:var(--wp--preset--color--noir)}
+.wp-element-button{min-height:44px;display:inline-flex;align-items:center;text-decoration:none}
+
+/* ---------- Motif du logo : cadre doré fin ---------- */
+.is-style-cadre-or{border:1px solid var(--mc-or);padding:var(--wp--preset--spacing--40)}
+.is-style-coins-or{position:relative}
+.is-style-coins-or::before,.is-style-coins-or::after{content:"";position:absolute;width:28px;height:28px;border:2px solid var(--mc-or);pointer-events:none;z-index:2}
+.is-style-coins-or::before{top:12px;left:12px;border-right:0;border-bottom:0}
+.is-style-coins-or::after{bottom:12px;right:12px;border-left:0;border-top:0}
+
+/* ---------- Tarifs ---------- */
+.carte-tarif{border:1px solid var(--mc-ligne);padding:var(--wp--preset--spacing--40);height:100%}
+.carte-tarif .prix{font-family:var(--wp--preset--font-family--titres);font-size:2.75rem;font-weight:300;line-height:1;color:var(--mc-or);margin:0}
+.carte-tarif .prix-unite{color:var(--wp--preset--color--gris);font-size:var(--wp--preset--font-size--small);margin-top:4px}
+
+/* ---------- Page sur fond clair ---------- */
+.page-template-page-claire,.page-template-page-claire .wp-site-blocks{background:var(--wp--preset--color--blanc-casse);color:var(--wp--preset--color--noir)}
+.page-template-page-claire main a:not(.wp-element-button){color:var(--wp--preset--color--or-fonce)}
+.page-template-page-claire .carte-tarif .prix{color:var(--wp--preset--color--or-fonce)}
+.page-template-page-claire .carte-tarif{border-color:#d9d3c4}
+
+/* ---------- Pied de page ---------- */
+.site-footer{border-top:1px solid var(--mc-ligne);color:var(--wp--preset--color--gris);font-size:var(--wp--preset--font-size--small)}
+.site-footer a{color:inherit}
+.site-footer a:hover{color:var(--mc-or)}
+
+/* ---------- Accessibilité ---------- */
+:where(a,button,input,select,textarea,.wp-element-button):focus-visible{outline:2px solid var(--mc-or);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

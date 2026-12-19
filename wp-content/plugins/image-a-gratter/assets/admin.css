@@ -1,0 +1,5 @@
+.srh-admin .srh-lead{max-width:720px;font-size:14px}
+.srh-admin .srh-media__preview{display:block;max-width:420px;height:auto;border:1px solid #dcdcde;filter:grayscale(1)}
+.srh-admin .srh-media__preview[hidden]{display:none}
+.srh-admin .srh-range{width:280px;vertical-align:middle}
+.srh-admin .srh-out{display:inline-block;min-width:110px;margin-left:10px;font-variant-numeric:tabular-nums;font-weight:600}

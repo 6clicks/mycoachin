@@ -1,0 +1,23 @@
+# Dépôt My Coach'in (6clicks) — racine : public/ du site Local.
+# On ne versionne QUE : CLAUDE.md, le thème mycoachin et le plugin image-a-gratter.
+# Ni cœur WordPress, ni wp-config.php, ni uploads, ni plugins tiers.
+
+/*
+!/.gitignore
+!/CLAUDE.md
+
+!/wp-content/
+/wp-content/*
+
+!/wp-content/themes/
+/wp-content/themes/*
+!/wp-content/themes/mycoachin/
+
+!/wp-content/plugins/
+/wp-content/plugins/*
+!/wp-content/plugins/image-a-gratter/
+# Autre plugin maison plus tard : ajouter une ligne !/wp-content/plugins/<nom>/
+
+.DS_Store
+node_modules/
+*.log
