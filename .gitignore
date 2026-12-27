@@ -5,6 +5,11 @@
 /*
 !/.gitignore
 !/CLAUDE.md
+!/suivi-temps/
+!/contenus/
+!/.claude/
+/.claude/settings.local.json
+/.claude/skills/apple-design
 
 !/wp-content/
 /wp-content/*

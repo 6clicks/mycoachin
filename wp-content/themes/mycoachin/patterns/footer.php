@@ -20,7 +20,7 @@
 
 <!-- wp:column -->
 <div class="wp-block-column"><!-- wp:paragraph -->
-<p><strong>Contact</strong><br>Adresse à compléter<br><a href="tel:+41000000000">Téléphone à compléter</a><br><a href="https://wa.me/41000000000">WhatsApp</a></p>
+<p><strong>Contact</strong><br>La Jonnaire, Chemin du Pissot 2<br>1847 Rennaz<br><a href="tel:+41794736286">+41 79 473 62 86</a><br><a href="https://wa.me/41794736286">WhatsApp</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 

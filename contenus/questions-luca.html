@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nouveau site My Coach'in — vos réponses</title>
+<meta name="claude:search" content="Questionnaire en ligne pour valider les contenus et décisions du nouveau site d’un studio de coaching sportif. On répond question par question (choix, textes à valider, informations à fournir) et les réponses s’enregistrent au fur et à mesure. Page sombre et dorée avec une barre de progression, façon formulaire de cahier des charges.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--noir:#0e0e0e;--anth:#1a1a1a;--creme:#f5f3ef;--carte:#fff;--gris:#5e5e5e;--or:#c4ae7d;--orf:#8a7444;--ligne:#e2ddd3}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--creme);color:var(--noir);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:300;line-height:1.05;margin:0}
+a{color:var(--orf)}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header{background:var(--noir);color:var(--creme);padding:40px 0 0}
+.logo{display:inline-grid;place-items:center;width:64px;height:64px;border:1px solid var(--or);color:var(--or);font:300 15px/1 "Barlow Condensed",sans-serif;letter-spacing:.12em;text-align:center}
+header h1{font-size:clamp(36px,6vw,52px);margin:28px 0 16px;text-transform:uppercase;letter-spacing:.02em}
+header p{color:#cfcac0;max-width:62ch;margin:0 0 12px}
+.prog{position:sticky;top:0;z-index:5;background:var(--noir);color:var(--creme);border-top:1px solid #2a2a2a}
+.prog .wrap{display:flex;gap:16px;align-items:center;padding-block:12px;flex-wrap:wrap}
+.bar{flex:1 1 200px;height:4px;background:#333}
+.bar i{display:block;height:100%;width:0;background:var(--or);transition:width .3s}
+#count{font-size:14px;white-space:nowrap}
+#sync{font-size:13px;color:#aaa}
+nav{display:flex;gap:8px;overflow-x:auto;padding:16px 0 24px}
+nav a{flex:none;color:var(--creme);text-decoration:none;border:1px solid #3a3a3a;padding:10px 14px;font-size:14px;min-height:44px;display:flex;align-items:center}
+nav a:hover,nav a:focus-visible{border-color:var(--or);color:var(--or)}
+main{padding:40px 0 80px}
+section{margin:0 0 56px}
+section>h2{font-size:clamp(30px,5vw,40px);text-transform:uppercase;letter-spacing:.02em;margin:0 0 8px}
+section>p{color:var(--gris);margin:0 0 20px}
+fieldset{border:1px solid var(--ligne);background:var(--carte);margin:0 0 14px;padding:22px 22px 18px;position:relative}
+fieldset.ok{border-left:3px solid var(--orf)}
+legend{float:left;width:100%;padding:0;font-weight:600;font-size:17px;margin-bottom:6px}
+legend+*{clear:both}
+.help{color:var(--gris);font-size:15px;margin:0 0 12px}
+.prop{border-left:2px solid var(--or);background:#faf8f4;padding:12px 16px;margin:0 0 14px;white-space:pre-line;font-size:15px}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.opts label{display:flex;align-items:center;gap:8px;border:1px solid var(--ligne);padding:10px 14px;min-height:44px;cursor:pointer;font-size:15px}
+.opts label:has(input:checked){border-color:var(--orf);background:#f6f1e6}
+.opts input{accent-color:var(--orf);width:18px;height:18px;margin:0}
+.rec{font-size:12px;color:var(--orf);font-weight:600}
+textarea,input[type=text]{width:100%;font:16px/1.4 Inter,sans-serif;padding:10px 12px;border:1px solid var(--ligne);background:#fff;color:var(--noir)}
+textarea:focus,input:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--orf);outline-offset:2px}
+.note{display:block;font-size:14px;color:var(--gris);margin-top:6px}
+.note textarea{margin-top:4px}
+.st{position:absolute;top:10px;right:14px;font-size:12px;color:var(--orf)}
+.fin{background:var(--noir);color:var(--creme);padding:32px 24px}
+.fin h2{font-size:34px;text-transform:uppercase;margin-bottom:12px}
+.fin p{color:#cfcac0}
+button{font:600 15px Inter,sans-serif;background:var(--or);color:var(--noir);border:0;padding:14px 22px;min-height:48px;cursor:pointer}
+button:hover{background:var(--creme)}
+#copyout{display:none;margin-top:16px;min-height:200px;background:#111;color:var(--creme);border-color:#333}
+footer{font-size:13px;color:var(--gris);padding:0 0 40px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+	<div class="wrap">
+		<div class="logo">MY<br>COACH’IN</div>
+		<h1>Nouveau site : vos réponses</h1>
+		<p>Bonjour Luca, voici les questions qui nous bloquent encore pour avancer sur le site. Répondez quand vous avez un moment, dans l’ordre que vous voulez : chaque réponse s’enregistre toute seule et vous pouvez revenir plus tard.</p>
+		<p><strong>Mise à jour du 27 décembre :</strong> j’ai pré-rempli ce que vous m’avez déjà répondu (bord doré à gauche). Jetez-y un œil au passage, et répondez surtout aux questions encore vides, en commençant par la réservation en ligne.</p>
+		<p>Pas sûr ? Laissez vide ou écrivez votre question dans « Précision ». Les options marquées <span style="color:var(--or)">conseillé</span> sont mes recommandations. — John, 6clicks</p>
+		<nav id="nav" aria-label="Rubriques"></nav>
+	</div>
+</header>
+<div class="prog"><div class="wrap"><div class="bar"><i id="barfill"></i></div><span id="count">0 réponse</span><span id="sync">Chargement…</span></div></div>
+<main><div class="wrap">
+	<div id="form"></div>
+	<div class="fin">
+		<h2>C’est tout !</h2>
+		<p>Vos réponses sont enregistrées au fur et à mesure, je les vois de mon côté. Si l’enregistrement en ligne ne fonctionne pas chez vous, copiez vos réponses et envoyez-les-moi par WhatsApp ou par e-mail.</p>
+		<button type="button" id="copy">Copier mes réponses</button>
+		<textarea id="copyout" readonly aria-label="Vos réponses à copier"></textarea>
+	</div>
+</div></main>
+<footer><div class="wrap">Projet de refonte du site My Coach’in · 6clicks</div></footer>
+
+<script>
+{
+const S = [
+	{ id: "supersaas", t: "Réservation en ligne (SuperSaaS)", d: "Nouveau : on aimerait afficher le planning des small groups directement sur le site, aux couleurs du studio, avec un lien vers SuperSaaS pour finaliser la réservation. Pour ça, il me faut quelques infos de votre compte SuperSaaS.", items: [
+		{ id: "supersaas_compte", k: "texte", l: "Nom de votre compte SuperSaaS", h: "C’est le nom qui apparaît dans l’adresse de votre planning : supersaas.com/schedule/NOM-DU-COMPTE/…", short: true },
+		{ id: "supersaas_planning", k: "texte", l: "Nom du planning des small groups", h: "Le nom du planning tel qu’il apparaît dans SuperSaaS (ou collez simplement le lien de votre planning).", short: true },
+		{ id: "supersaas_formule", k: "choix", l: "Votre formule SuperSaaS", h: "La formule gratuite limite le nombre de réservations à venir et affiche de la publicité.", o: ["Gratuite", "Payante", "Je ne sais pas"] },
+		{ id: "env_supersaas_cle", k: "envoi", l: "Clé d’API SuperSaaS envoyée par WhatsApp ou e-mail", h: "Dans SuperSaaS : Account Info, tout en bas, bouton « Generate ». Merci de ne pas la coller ici : envoyez-la-moi directement, c’est une sorte de mot de passe." }
+	]},
+	{ id: "studio", t: "Le studio et vous", d: "Pour la page « Le studio », le contact et le pied de page.", items: [
+		{ id: "texte_luca", k: "valider", l: "Votre présentation, raccourcie", p: "Luca Morelli — Fondateur de My Coach’in\n« Un esprit sain dans un corps sain. »\n\nOriginaire du Tessin et ancien gymnaste aux agrès, j’enseigne le sport depuis plus de 20 ans : expert SSBS dans la formation ski et snowboard, professeur de sport, puis personal trainer. J’ai fondé My Coach’in pour réunir mes deux passions : le sport et le lien entre les gens.\n\nMon approche : un suivi rapproché, l’équilibre entre force, vitesse et mobilité, et des conseils en nutrition pour qui le souhaite. Le but : vous sentir mieux au quotidien et découvrir ce dont votre corps est capable." },
+		{ id: "annee", k: "texte", l: "En quelle année avez-vous ouvert le studio ?", short: true },
+		{ id: "experience", k: "choix", l: "Votre expérience dans l’enseignement du sport", h: "Vous avez indiqué « près de 30 ans », mais validé votre présentation avec « plus de 20 ans ». Lequel garde-t-on (texte et chiffre « 20+ ») ?", o: ["Plus de 20 ans", "Près de 30 ans", "Plus de 30 ans"] },
+		{ id: "slogan", k: "choix", l: "Garder le slogan « Repousser vos limites » ?", h: "Par exemple dans le titre de l’onglet du navigateur ou en signature.", o: ["Oui", "Non"] },
+		{ id: "adresse", k: "valider", l: "Adresse du studio", p: "La Jonnaire, Chemin du Pissot 2\n1847 Rennaz" },
+		{ id: "espaces", k: "texte", l: "Décrivez vos 2 espaces en quelques mots", h: "Surface, matériel, ambiance : ce qui les rend différents." },
+		{ id: "acces", k: "texte", l: "Comment venir au studio ?", h: "Parking, arrêt de bus ou gare la plus proche, à pied depuis…" },
+		{ id: "whatsapp", k: "choix", l: "Numéro WhatsApp", h: "Pour le bouton « Écrire sur WhatsApp ».", o: ["Le même que le téléphone (+41 79 473 62 86)", "Un autre numéro (préciser)"] },
+		{ id: "societe", k: "texte", l: "Forme de l’entreprise", short: true },
+		{ id: "ide_tva", k: "texte", l: "Numéro IDE et TVA", h: "Numéro IDE (CHE-…) et assujetti à la TVA oui / non. Nécessaire pour les mentions légales et les conditions générales.", short: true }
+	]},
+	{ id: "cours", t: "Les cours", d: "Pour les pages Coaching et le planning.", items: [
+		{ id: "small_group_2027", k: "multi", l: "Liste définitive des small groups en 2027", h: "Vous avez coché HBX Round et HBX Boxing, et noté aussi les autres cours ci-dessous. Cochez ceux qui seront vraiment au planning en 2027.", o: ["HBX Round", "HBX Boxing", "HBX Move", "HBX Fusion", "Circuit Training", "Athletiks", "Athletiks Force", "Aerial Circus"] },
+		{ id: "aerial", k: "choix", l: "Aerial Circus sur le site ?", h: "Le yoga aérien est retiré du site. Aerial Circus doit-il apparaître ?", o: ["Oui, c’est un cours à part entière", "Non"] },
+		{ id: "hbx_round", k: "choix", l: "HBX Round remplace-t-il l’ancien HBX Fusion ?", o: ["Oui", "Non, c’est un autre cours"] },
+		{ id: "round_texte", k: "texte", l: "HBX Round, c’est quoi ?", h: "Deux ou trois phrases, ou le kit HBX (demandé à Planet Fitness) s’il arrive bientôt." },
+		{ id: "fusion_texte", k: "valider", l: "Texte HBX Fusion", h: "Le matériel est-il toujours utilisé ?", p: "Un circuit d’entraînement varié : sangles TRX, élastiques, ballon lesté, poids, caisse de saut et échelle de vitesse. Pour gagner en force, en endurance et en agilité." },
+		{ id: "move", k: "texte", l: "Le cours Move, c’est quoi ?" },
+		{ id: "kids", k: "texte", l: "Cours Kids : âges, jour et horaire", short: true },
+		{ id: "teens", k: "texte", l: "Cours Teens : âges, jour, horaire et contenu" },
+		{ id: "duo", k: "texte", l: "Le Duo Training, pour qui ?" },
+		{ id: "nutripure", k: "choix", l: "L’espace Nutripure au studio, c’est…", o: ["De la vente de produits", "Des conseils", "Les deux"] },
+		{ id: "bilan_nutri", k: "choix", l: "Les conseils en nutrition sont…", o: ["Inclus dans le coaching", "Payant (préciser le prix)", "Offert à la première visite"] }
+	]},
+	{ id: "tarifs", t: "Tarifs et conditions", d: "Pas de page Tarifs : chaque prix est affiché sur la page de sa prestation. Les réponses servent aussi aux conditions générales.", items: [
+		{ id: "prix_publies", k: "valider", l: "Les prix affichés sur le site", p: "Personal Training — 120 CHF les 60 min\nSmall Group — 35 CHF la séance (carte de 5 : 175 CHF, valable 3 mois)\nKids & Teens — 25 CHF la séance (carte de 10 : 250 CHF)\n\nSur demande, non publiés : Liberté, Engagement, forfaits Personal Training, Duo Training." },
+		{ id: "seance_unite", k: "choix", l: "Peut-on venir à une séance à l’unité (35 CHF ou 25 CHF) ?", o: ["Oui, à l’unité ou par carte", "Non, uniquement par carte"] },
+		{ id: "validite_carte", k: "choix", l: "Validité de la carte 5 séances", o: ["3 mois", "6 mois", "12 mois", "Sans limite"] },
+		{ id: "carte5_depart", k: "choix", l: "Les 3 mois de la carte 5 séances courent…", o: ["Dès l’achat", "Dès le premier passage"] },
+		{ id: "validite_carte10", k: "choix", l: "Validité de la carte 10 séances Kids & Teens", o: ["3 mois", "6 mois", "12 mois", "L’année scolaire", "Sans limite"] },
+		{ id: "validite_pt", k: "texte", l: "Validité des forfaits Personal Training et Duo", h: "Par exemple : 5 séances valables 3 mois, 10 séances valables 6 mois.", short: true },
+		{ id: "carte_partage", k: "choix", l: "La carte peut-elle être partagée avec quelqu’un ?", o: ["Non, elle est personnelle", "Oui"] },
+		{ id: "preavis", k: "choix", l: "Liberté mensuel : comment arrêter ?", o: ["Pour la fin du mois, sans préavis", "Avec un mois de préavis"] },
+		{ id: "eng_paiement", k: "choix", l: "Engagement 12 mois : paiement", o: ["Chaque mois", "En une fois", "Au choix du client"] },
+		{ id: "eng_fin", k: "choix", l: "Engagement : que se passe-t-il après 12 mois ?", o: ["Il passe en Liberté mensuel, résiliable chaque mois", "Il s’arrête simplement", "Il repart pour 12 mois"] },
+		{ id: "eng_pause", k: "choix", l: "Engagement : pause pour les vacances ?", h: "La pause sur certificat médical (accident, maladie, grossesse) est prévue dans tous les cas.", o: ["Non", "Oui (préciser combien de semaines par an)"] },
+		{ id: "eng_resiliation", k: "choix", l: "Engagement : arrêt avant la fin pour un juste motif", h: "Déménagement loin du studio, incapacité durable sur certificat médical.", o: [["Avec un mois de préavis", 1], "Avec des frais (préciser)", "Pas possible"] },
+		{ id: "annul_sg", k: "choix", l: "Small group : annulation gratuite jusqu’à…", o: ["5 h avant", "6 h avant", "12 h avant", "24 h avant"] },
+		{ id: "annul_abonnes", k: "choix", l: "Small group : un abonné (Liberté, Engagement) annule trop tard ou ne vient pas", o: [["Rien, mais réservation bloquée après plusieurs absences", 1], "Une pénalité (préciser)", "Rien"] },
+		{ id: "annul_pt", k: "choix", l: "Personal training : annulation gratuite jusqu’à…", o: ["24 h avant", "48 h avant"] },
+		{ id: "retard", k: "choix", l: "Retard maximal accepté au cours (échauffement)", o: ["10 minutes", "15 minutes", "Pas de règle"] },
+		{ id: "rappel", k: "choix", l: "Frais de rappel en cas de retard de paiement", o: ["Aucun", "Dès le 2e rappel (préciser le montant)"] },
+		{ id: "paiement", k: "multi", l: "Moyens de paiement acceptés", o: ["TWINT", "Virement / facture", "Carte", "Espèces"] }
+	]},
+	{ id: "offre", t: "L’offre de bienvenue", d: "C’est ce que gagne le visiteur qui gratte la photo de l’accueil.", items: [
+		{ id: "offre_essai", k: "choix", l: "Quelle offre pour les nouveaux clients ?", o: ["Une séance d’essai et un bilan personnalisé offerts", "7 jours d’entraînements offerts (bilan inclus)", "Autre (préciser)"] }
+	]},
+	{ id: "site", t: "Le site et les outils", d: "Quelques décisions pratiques.", items: [
+		{ id: "pixel_fb", k: "choix", l: "Faites-vous de la publicité sur Facebook / Instagram ?", o: ["Oui, en ce moment", "Pas maintenant, mais bientôt", "Non"] },
+		{ id: "anciennes_adresses", k: "choix", l: "Les adresses de Lila et Diego", o: ["Rediriger vers luca@mycoachin.ch", "Les supprimer"] },
+		{ id: "carte", k: "choix", l: "La carte sur la page Contact", o: ["Une image du plan, qui ouvre Google Maps au clic", "La carte Google interactive, chargée après accord du visiteur"] },
+		{ id: "avis", k: "texte", l: "Vos avis Google préférés", h: "Choisissez 4 à 6 avis et collez-les ici (ou leurs auteurs), avec l’accord des personnes. On affichera seulement le prénom et l’initiale." },
+		{ id: "photos_accord", k: "choix", l: "Photos du shooting avec des clients", h: "Pour les publier, il faut l’accord écrit de chaque personne (et des parents pour les enfants).", o: ["Seulement moi et le studio, sans clients", "Avec des clients : je m’occupe des accords", "Je préfère en parler"] }
+	]},
+	{ id: "envois", t: "À m’envoyer", d: "Cochez quand c’est fait.", items: [
+		{ id: "env_nutripure", k: "envoi", l: "Logo et visuels Nutripure" },
+		{ id: "env_hbx", k: "envoi", l: "Kit HBX (demandé à Planet Fitness)" }
+	]},
+	{ id: "libre", t: "Autre chose ?", d: "", items: [
+		{ id: "remarques", k: "texte", l: "Remarques, idées, questions", h: "Tout ce qui vous passe par la tête sur le nouveau site." }
+	]}
+];
+const ALL = S.flatMap(s => s.items.map(i => ({ ...i, sec: s.t })));
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const LS = "mycoachin-questions-luca";
+
+const optsHtml = (it, multi) => `<div class="opts">${it.o.map((o, n) => {
+	const [lab, rec] = Array.isArray(o) ? o : [o, 0];
+	return `<label><input type="${multi ? "checkbox" : "radio"}" name="${it.id}" id="${it.id}-${n}" value="${esc(lab)}"> ${esc(lab)}${rec ? ' <span class="rec">conseillé</span>' : ""}</label>`;
+}).join("")}</div>`;
+
+function itemHtml(it) {
+	let body = it.h ? `<p class="help">${esc(it.h)}</p>` : "";
+	let note = true;
+	if (it.k === "valider") {
+		body += `<div class="prop">${esc(it.p)}</div>` + optsHtml({ id: it.id, o: ["C’est bon", "À modifier"] });
+	} else if (it.k === "choix") body += optsHtml(it);
+	else if (it.k === "multi") body += optsHtml(it, true);
+	else if (it.k === "envoi") body += optsHtml({ id: it.id, o: ["Envoyé"] }, true);
+	else { body += it.short ? `<input type="text" id="${it.id}-txt" aria-label="${esc(it.l)}">` : `<textarea id="${it.id}-txt" rows="3" aria-label="${esc(it.l)}"></textarea>`; note = false; }
+	if (note) body += `<label class="note">${it.k === "valider" ? "Corrections" : "Précision"} (facultatif)<textarea id="${it.id}-note" rows="2"></textarea></label>`;
+	return `<fieldset id="q-${it.id}" data-id="${it.id}"><legend>${esc(it.l)}</legend>${body}<span class="st" aria-live="polite"></span></fieldset>`;
+}
+$("form").innerHTML = S.map(s => `<section id="${s.id}"><h2>${esc(s.t)}</h2>${s.d ? `<p>${esc(s.d)}</p>` : ""}${s.items.map(itemHtml).join("")}</section>`).join("");
+$("nav").innerHTML = S.map(s => `<a href="#${s.id}">${esc(s.t)}</a>`).join("");
+
+function read(id) {
+	const it = ALL.find(i => i.id === id), fs = $("q-" + id);
+	const note = $(id + "-note")?.value || "";
+	let v;
+	if (it.k === "multi" || it.k === "envoi") v = [...fs.querySelectorAll("input:checked")].map(e => e.value);
+	else if (it.k === "texte") v = $(id + "-txt").value;
+	else v = fs.querySelector("input:checked")?.value || "";
+	return { v, note };
+}
+function apply(id, d) {
+	const it = ALL.find(i => i.id === id), fs = $("q-" + id);
+	if (!it || !fs || !d) return;
+	if (it.k === "texte") $(id + "-txt").value = d.v || "";
+	else fs.querySelectorAll("input").forEach(e => e.checked = Array.isArray(d.v) ? d.v.includes(e.value) : e.value === d.v);
+	const n = $(id + "-note"); if (n) n.value = d.note || "";
+	mark(id);
+}
+const answered = d => d && (Array.isArray(d.v) ? d.v.length : String(d.v).trim()) ? 1 : 0;
+function mark(id) { $("q-" + id).classList.toggle("ok", !!answered(read(id))); progress(); }
+function progress() {
+	const n = ALL.filter(i => answered(read(i.id))).length;
+	$("count").textContent = `${n} / ${ALL.length} réponses`;
+	$("barfill").style.width = (n / ALL.length * 100) + "%";
+}
+function saveLocal() {
+	try { localStorage.setItem(LS, JSON.stringify(Object.fromEntries(ALL.map(i => [i.id, read(i.id)])))); } catch (e) {}
+}
+try { const saved = JSON.parse(localStorage.getItem(LS) || "{}"); for (const id in saved) apply(id, saved[id]); } catch (e) {}
+progress();
+
+let db = null;
+const chain = {}, timers = {}, dirty = new Set();
+function status(id, txt) { const s = $("q-" + id)?.querySelector(".st"); if (s) s.textContent = txt; }
+function save(id) {
+	const data = { ...read(id), at: Date.now() };
+	saveLocal();
+	if (!db) { status(id, "Enregistré sur cet appareil"); dirty.delete(id); return; }
+	status(id, "Enregistrement…");
+	chain[id] = (chain[id] || Promise.resolve()).then(() => db.doc("reponses/" + id).set(data))
+		.then(() => { status(id, "Enregistré"); dirty.delete(id); })
+		.catch(() => { status(id, "Non enregistré en ligne : copiez vos réponses en bas"); dirty.delete(id); $("sync").textContent = "Enregistrement en ligne impossible"; });
+}
+function onEdit(e) {
+	const fs = e.target.closest("fieldset"); if (!fs) return;
+	const id = fs.dataset.id;
+	dirty.add(id); mark(id);
+	clearTimeout(timers[id]);
+	timers[id] = setTimeout(() => save(id), e.type === "change" ? 0 : 900);
+}
+$("form").addEventListener("input", onEdit);
+$("form").addEventListener("change", onEdit);
+
+$("copy").addEventListener("click", async () => {
+	const txt = S.map(s => `== ${s.t} ==\n` + s.items.map(it => {
+		const d = read(it.id);
+		const v = Array.isArray(d.v) ? d.v.join(", ") : d.v;
+		return `- ${it.l} : ${v || "—"}${d.note ? `\n  (${d.note})` : ""}`;
+	}).join("\n")).join("\n\n");
+	const out = $("copyout");
+	out.value = txt;
+	try { await navigator.clipboard.writeText(txt); $("copy").textContent = "Copié !"; setTimeout(() => $("copy").textContent = "Copier mes réponses", 2000); }
+	catch (e) { out.style.display = "block"; out.select(); $("copy").textContent = "Sélectionnez le texte ci-dessous"; }
+});
+
+const tm = setTimeout(() => { if (!db) $("sync").textContent = "Enregistrement sur cet appareil seulement"; }, 10000);
+(async () => {
+	try {
+		const d = await window.claude?.use?.("db");
+		if (!d) { clearTimeout(tm); $("sync").textContent = "Enregistrement sur cet appareil seulement"; return; }
+		db = d;
+		db.collection("reponses").onSnapshot(snap => {
+			clearTimeout(tm);
+			$("sync").textContent = "Réponses enregistrées en ligne";
+			for (const doc of snap.docs) {
+				const id = doc.id, fs = $("q-" + id);
+				if (!fs || dirty.has(id) || fs.contains(document.activeElement)) continue;
+				apply(id, doc.data());
+			}
+			saveLocal();
+		}, () => { clearTimeout(tm); $("sync").textContent = "Enregistrement en ligne impossible"; });
+	} catch (e) { clearTimeout(tm); $("sync").textContent = "Enregistrement sur cet appareil seulement"; }
+})();
+}
+</script>
+</body>
+</html>

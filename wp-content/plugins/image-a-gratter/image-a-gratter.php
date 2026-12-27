@@ -211,7 +211,7 @@ function srh_settings_page() {
 				srh_field_text( 'prize_title', __( 'Titre', 'image-a-gratter' ), $s );
 				srh_field_text( 'prize_text', __( 'Texte', 'image-a-gratter' ), $s, 'textarea' );
 				srh_field_text( 'prize_button', __( 'Texte du bouton', 'image-a-gratter' ), $s );
-				srh_field_text( 'prize_url', __( 'Lien du bouton', 'image-a-gratter' ), $s, 'url', __( 'Par exemple la page Planning (réservation SuperSaaS).', 'image-a-gratter' ) );
+				srh_field_text( 'prize_url', __( 'Lien du bouton', 'image-a-gratter' ), $s, 'url', __( 'Par exemple la page Contact ou un lien WhatsApp (séance découverte sur rendez-vous).', 'image-a-gratter' ) );
 				?>
 			</table>
 
