@@ -133,7 +133,7 @@ Style **« À gratter »** sur le bloc **Bannière** (`core/cover`), plus un rac
 À recevoir :
 - Numéro IDE et statut TVA (raison individuelle Luca Morelli).
 - Parking, arrêt de bus ou gare la plus proche.
-- Lien SuperSaaS ; logo et visuels Nutripure ; kit HBX (droits à vérifier).
+- Lien SuperSaaS ; visuels Nutripure (logos reçus le 27.12.2026, dans `assets/images/nutripure/`) ; kit HBX (droits à vérifier).
 - 4 à 6 avis Google choisis, avec accord des personnes.
 
 Réglé :
