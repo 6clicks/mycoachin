@@ -25,7 +25,7 @@ Langue du site, du code commenté et des messages de commit : **français**.
 
 ## Arborescence (12 pages)
 
-Menu : **Accueil · Le studio · Coaching ▸ · Planning · Contact**
+Menu : **Accueil · Le studio · Coaching ▸ · Cours · Planning · Contact · Réserver** (desktop : 3 liens de chaque côté du logo ; « Cours » mène à la liste des cours de la page Small Group, décidé par John le 29.12.2026). Desktop le plus simple possible : « Cours » est un lien simple, sans menu déroulant. Mobile : menu plein écran en accordéon, Coaching et Cours se déplient (Cours : les 7 cours, chacun vers sa section de Small Group).
 
 **Pas de page Tarifs** (demande de Luca, 27.12.2026) : les prix sont dans les pages des prestations.
 
@@ -33,7 +33,7 @@ Menu : **Accueil · Le studio · Coaching ▸ · Planning · Contact**
 - **Le studio** : Luca, approche, les 2 espaces. Ouvert en 2014, 300 m² sur deux niveaux. (**Lila et Diego n'apparaissent pas sur le site** ; on garde seulement leurs e-mails et leurs séances dans SuperSaaS. Pas de grille d'équipe, mais prévoir un pattern réutilisable si un coach arrive.)
 - **Coaching** (page d'ensemble) avec sous-pages :
   - Personal Training (séance 60 min, forfaits PT, Duo Training)
-  - Small Group (HBX Round, HBX Boxing, HBX Move ; HBX Fusion existe toujours et n'est pas remplacé par Round ; liste 2027 exacte à confirmer)
+  - Small Group, 7 cours en 2027 : HBX Round, HBX Boxing, HBX Move, HBX Fusion, Circuit Training, Athletiks, Athletiks Force (Round et Fusion sont deux cours différents). **Aerial Circus existe mais n'apparaît pas sur le site.**
   - Kids & Teens (une page, mais **deux cours distincts** : Kids 8–14 ans, mercredi 13h30–14h15 ; Teens 14–18 ans, mercredi 17h30–18h15)
   - Nutrition et récupération (espace **Nutripure**)
   - (plus tard) Physiothérapie : page en brouillon, publiée seulement quand le partenariat est confirmé
@@ -43,19 +43,30 @@ Menu : **Accueil · Le studio · Coaching ▸ · Planning · Contact**
 Pied de page : **Julbo, Ortovox, Jardins de la santé (JASA)** = produits en vente au studio, très secondaires (petite mention « En vente au studio », pas de mise en avant) · `© {année} My Coach'in` dynamique · « Réalisation 6clicks ».
 **Herbalife est retiré.** Le **yoga (aérien) est retiré** partout, y compris dans les `<title>`.
 
-## Tarifs 2027 (confirmés par Luca le 27.12.2026)
+## Tarifs 2027 (2e formulaire de Luca, 27.12.2026)
 
-**Seuls ces trois prix sont publiés**, chacun dans la page de sa prestation :
+**Seuls les prix de ce tableau sont publiés**, chacun dans la page de sa prestation :
 
 | Prestation | Prix mis en avant | Précision visible à côté | Pattern |
 | --- | --- | --- | --- |
-| Personal Training | 120 CHF / 60 min | — | `mycoachin/tarif-personal-training` |
+| Personal Training | Dès 120 CHF / séance | 60 min, individuel ; séance à l'unité : 130 CHF ; forfait de 10 : 1'200 CHF ; autres forfaits sur demande | `mycoachin/tarif-personal-training` |
 | Small Group | 35 CHF / séance | carte de 5 : 175 CHF, valable 3 mois | `mycoachin/tarif-small-group` |
 | Kids & Teens | 25 CHF / séance | carte de 10 : 250 CHF | `mycoachin/tarif-kids-teens` |
 
-**Ne jamais publier** (ni page, ni conditions générales, ni données structurées) les prix de Liberté, Engagement, des forfaits PT et du Duo Training : bouton « Découvrez nos formules » vers Contact.
+**Small Group et Kids & Teens : pas de séance à l'unité**, uniquement par carte. Le prix de la carte doit donc être bien visible à côté du prix par séance.
+
+**Ne jamais publier** (ni page, ni conditions générales, ni données structurées) les prix de Liberté, Engagement, des forfaits PT de 5, 20 et 40 séances et du Duo Training : bouton « Demander nos formules » : ouvre la modale Contact avec un message prérempli selon la prestation.
 → Transformer chaque pattern en pattern synchronisé, pour que Luca modifie un prix à un seul endroit.
 Conditions détaillées : `contenus/conditions-generales.md`.
+
+## Slogan
+
+« Entraînez-vous autrement. » — sous-titre : « Un coaching personnalisé. Des résultats durables. Une expérience humaine. »
+« Repousser vos limites » est abandonné. Expérience de Luca : « plus de 20 ans ».
+
+## Maquette Figma de l'accueil
+
+Lien, sections (nœuds Figma) et **liste des corrections à faire** : `contenus/maquette-accueil.md`. À lire avant d'intégrer l'accueil. En cas d'écart, la maquette fait foi pour le design, ce fichier et `contenus/textes-site.md` pour les prix et les contenus.
 
 ## Direction artistique — « Noir mat et champagne »
 
@@ -78,7 +89,7 @@ Conditions détaillées : `contenus/conditions-generales.md`.
 - **En-tête par-dessus le hero sur l'accueil** : variante `parts/header-overlay.html` utilisée seulement dans `templates/front-page.html`, en `position:absolute`, avec `pointer-events:none` sur le conteneur et `pointer-events:auto` sur liens et boutons (on peut gratter sous le menu). Penser au décalage de la barre d'admin. Les autres pages gardent l'en-tête classique.
 - **Minimum de plugins.** Pas d'Elementor, pas de constructeur.
 - WhatsApp (`https://wa.me/41794736286`) et téléphone (`tel:+41794736286`) : simples liens, sans plugin.
-- SuperSaaS : widget intégré dans la page Planning ; tester l'affichage mobile.
+- SuperSaaS : compte `Mycoachin`, planning `SMALL_GROUP_TRAINING` (https://www.supersaas.fr/schedule/Mycoachin/SMALL_GROUP_TRAINING) ; widget intégré dans la page Planning ; tester l'affichage mobile.
 - Séance découverte : sur rendez-vous, donc le bouton mène vers WhatsApp ou Contact, pas vers Planning.
 - Carte (page Contact) : image du plan hébergée sur le site, lien Google Maps, bouton « Calculer mon itinéraire », infos parking.
 - Avis Google : sélection manuelle dans un pattern (pas d'API), prénom + initiale, avec accord, et bouton « Voir tous nos avis Google ». Flux Instagram : simple lien (flux automatique = option non retenue).
@@ -124,19 +135,18 @@ Style **« À gratter »** sur le bloc **Bannière** (`core/cover`), plus un rac
 ## En attente côté client (Luca)
 
 À clarifier :
-- Liste exacte des cours 2027 et descriptifs manquants (Round, Circuit Training, Athletiks, Athletiks Force, Aerial Circus) ; Aerial Circus à afficher alors que le yoga aérien est retiré ?
-- Séance à l'unité possible à 35 et 25 CHF, ou uniquement par carte ?
-- Validité de la carte de 10 Kids & Teens.
-- Annulation tardive ou absence en Small Group pour les abonnés.
-- « Plus de 20 ans » ou « près de 30 ans » d'expérience.
+- Annulation tardive ou absence en Small Group pour les abonnés : réservation bloquée après plusieurs absences, ou 35 CHF par séance dès le 2e manquement sur 30 jours ? (ses deux réponses se contredisent)
+- Statut TVA.
+- Carte de 10 Kids & Teens, valable « l'année scolaire » : date de fin exacte, et cas d'une carte achetée au printemps.
+- Aerial Circus : accepte-t-il qu'il soit visible dans le planning SuperSaaS intégré au site ?
 
 À recevoir :
-- Numéro IDE et statut TVA (raison individuelle Luca Morelli).
-- Parking, arrêt de bus ou gare la plus proche.
-- Lien SuperSaaS ; visuels Nutripure (logos reçus le 27.12.2026, dans `assets/images/nutripure/`) ; kit HBX (droits à vérifier).
-- 4 à 6 avis Google choisis, avec accord des personnes.
+- Textes de HBX Boxing (et sa différence avec HBX Round), Circuit Training, Athletiks, Athletiks Force.
+- Visuels Nutripure (logos reçus le 27.12.2026, dans `assets/images/nutripure/`) ; kit HBX (indiqué « Envoyé », réception et droits à vérifier).
+- Validation des 6 avis Google proposés par John, et accord des personnes.
 
 Réglé :
 - 20.12.2026 : accès au domaine et à Infomaniak reçus ; logo d'origine reçu ; **les e-mails migrent avec le site chez AlpHosting**.
 - 27.12.2026 : adresses lila@ et diego@ à **recréer chez AlpHosting** et garder actives. Dès le 01.06.2027 : accès coupés, redirection vers luca@mycoachin.ch et réponse automatique ; suppression vers le 01.12.2027.
+- 27.12.2026 (2e formulaire) : slogan, « plus de 20 ans », liste des cours, prix, séances uniquement par carte, textes HBX Round / Fusion / Move, accès et parking, lien SuperSaaS, IDE CHE-255.932.316 (raison individuelle Luca Morelli).
 - 27.12.2026 : WhatsApp = numéro de téléphone ; offre de bienvenue = séance découverte et bilan offerts.

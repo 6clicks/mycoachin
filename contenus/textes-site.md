@@ -15,7 +15,7 @@ Fichier de travail pour la refonte 2027 : textes du site actuel, propositions r�
 | Adresse | La Jonnaire, Chemin du Pissot 2, 1847 Rennaz |
 | Téléphone | +41 79 473 62 86 |
 | E-mail | luca@mycoachin.ch |
-| Slogan du site | « Repousser vos limites » |
+| Slogan du site | « Repousser vos limites » (abandonné, voir Accueil) |
 
 ☑ Adresse validée, 2 espaces au même endroit
 ☑ WhatsApp = numéro de téléphone
@@ -33,11 +33,16 @@ Fichier de travail pour la refonte 2027 : textes du site actuel, propositions r�
 
 **Proposition**
 > *Surtitre* : Studio de coaching sportif · Rennaz, Chablais
-> *Titre* : Le coaching sur mesure
+> *Titre* : voir le slogan de Luca ci-dessous
 > *Chapô* : Un studio privé, un coach, un programme pensé pour vous. Personal training, small group et nutrition au cœur du Chablais.
 > *Boutons* : Réserver une séance découverte · Écrire sur WhatsApp
 
-☐ Garder le slogan « Repousser vos limites » quelque part (titre du site, balise title) ?
+**Slogan de Luca** (remplace « Repousser vos limites »)
+> Entraînez-vous autrement.
+> Un coaching personnalisé. Des résultats durables. Une expérience humaine.
+
+☑ Slogan fourni par Luca le 27.12.2026
+☑ Emplacement : titre du hero, à la place de « Le coaching sur mesure » (fait dans la maquette Figma)
 
 ### Carte « Gagné ! » (image à gratter)
 
@@ -62,7 +67,7 @@ Fichier de travail pour la refonte 2027 : textes du site actuel, propositions r�
 
 ### Avis clients
 
-Rien sur le site actuel. ☐ Luca choisit 4 à 6 avis Google (prénom + initiale).
+Rien sur le site actuel. ☐ John propose 6 avis Google variés (coaching, résultats, ambiance Small Group, infrastructures, diversité, jeunes) ; Luca valide et demande les accords. Prénom + initiale. *Bouton* : Voir tous nos avis Google
 
 ---
 
@@ -92,7 +97,7 @@ Rien sur le site actuel. ☐ Luca choisit 4 à 6 avis Google (prénom + initiale
 
 ☑ Texte validé par Luca
 ☑ Studio ouvert en 2014
-☐ Luca indique « près de 30 ans » d'expérience, mais a validé le texte avec « plus de 20 ans » : à harmoniser (texte et repère « 20+ »)
+☑ Expérience : « plus de 20 ans » (texte et repère « 20+ »)
 
 ### Approche
 
@@ -125,11 +130,13 @@ Rien sur le site actuel. ☐ Luca choisit 4 à 6 avis Google (prénom + initiale
 > - Évacuer le stress
 > - Reprendre le sport en sécurité après une blessure, une grossesse ou une maladie
 >
-> **Tarif** : 120 CHF la séance de 60 min · *Bouton* : Découvrez nos formules
+> **Tarif** : Dès 120 CHF / séance · 60 minutes de coaching individuel
+> Avec le forfait de 10 séances (1'200 CHF) · Séance à l'unité : 130 CHF · Autres forfaits sur demande
+> *Bouton* : Demander nos formules
 >
 > **Duo Training** — En couple, entre amis, collègues ou en famille : vous partagez la séance, pas forcément le même niveau ni les mêmes objectifs. Les exercices et l'intensité sont adaptés à chacun. *Bouton* : Contactez-nous
 
-☑ Prix des forfaits PT et du Duo : sur demande, ne pas publier
+☑ Prix des forfaits PT de 5, 20 et 40 séances et du Duo : sur demande, ne pas publier
 
 ---
 
@@ -164,23 +171,37 @@ Rien sur le site actuel. ☐ Luca choisit 4 à 6 avis Google (prénom + initiale
 **Actuel — HBX Fusion**
 > L'univers du circuit-training. Sangles TRX, élastiques, ballon lesté, poids, caisse de saut, échelle de vitesse. Idéal pour devenir plus fort, plus endurant et plus agile.
 
-**Proposition — HBX Fusion**
-> Un circuit d'entraînement varié : sangles TRX, élastiques, ballon lesté, poids, caisse de saut et échelle de vitesse. Pour gagner en force, en endurance et en agilité.
+**HBX Fusion** (texte de Luca)
+> HBX Fusion est un entraînement fonctionnel complet sous forme de circuit, combinant renforcement musculaire, cardio, explosivité et coordination.
+>
+> À travers différents ateliers utilisant des sangles de suspension TRX, des plyo box, des kettlebells, des hexagones de coordination et des slam balls, chaque participant développe sa force, son endurance et son agilité.
+>
+> Un entraînement dynamique, varié et stimulant, avec une intensité adaptée au niveau de chacun.
 
-☐ HBX Fusion : texte à valider par Luca (matériel toujours utilisé ?)
+☑ Texte fourni par Luca
 
-**Proposition — HBX Round**
-> ✎ Pas de texte actuel. HBX Round ne remplace pas HBX Fusion : ce sont deux cours. À rédiger avec le kit HBX (demandé à Planet Fitness).
+**HBX Round** (texte de Luca)
+> HBX Round est un entraînement dynamique inspiré de la boxe anglaise, alternant des rounds de frappe sur sac et des exercices de préparation physique, sans contact entre les participants.
+>
+> Ce concept associe techniques de boxe, cardio, renforcement musculaire, coordination et explosivité. Accessible à tous les niveaux, il permet de se défouler et d'améliorer sa condition physique dans une ambiance motivante et conviviale.
 
-**Proposition — HBX Move** (d'après Luca)
+☑ Texte fourni par Luca. Round et Fusion sont deux cours différents.
+
+**Circuit Training, Athletiks, Athletiks Force**
+> ✎ Textes à recevoir de Luca.
+
+☐ HBX Boxing : texte à valider, en précisant la différence avec HBX Round
+
+**HBX Move** (texte de Luca)
 > Un entraînement fonctionnel complet : renforcement, cardio, mobilité et coordination. Tout le corps travaille, à une intensité adaptée à votre niveau.
 
 **Actuel — Cross Training** (pour mémoire)
 > Entraînement fonctionnel de haute intensité et de courte durée : cardio et renforcement musculaire dans la même séance. Endurance, résistance, force, vitesse, coordination et agilité.
 
-**Tarif** : 35 CHF la séance (carte de 5 séances : 175 CHF, valable 3 mois) · *Bouton* : Découvrez nos formules
+**Tarif** : 35 CHF / séance · Carte de 5 séances : 175 CHF, valable 3 mois · Abonnements illimités sur demande · *Bouton* : Demander nos formules
 
-☐ Liste exacte des cours 2027. Luca a coché HBX Round et HBX Boxing, et noté aussi : HBX Move, HBX Fusion, Circuit Training, Athletiks Force, Athletiks, Aerial Circus
+☑ Uniquement par carte, pas de séance à l'unité
+☑ Cours 2027 sur le site : HBX Round, HBX Boxing, HBX Move, HBX Fusion, Circuit Training, Athletiks, Athletiks Force. Aerial Circus existe mais n'apparaît pas sur le site.
 ☑ Les Mills GRIT et Cross Training : non cochés par Luca, à retirer
 
 ---
@@ -205,7 +226,8 @@ Rien sur le site actuel. ☐ Luca choisit 4 à 6 avis Google (prénom + initiale
 > **Tarif** : 25 CHF la séance (carte de 10 séances : 250 CHF)
 
 ☑ Âges, contenus, horaires et tarif reçus de Luca
-☐ Validité de la carte de 10 séances
+☑ Uniquement par carte, pas de séance à l'unité
+☐ Carte de 10 valable l'année scolaire : date de fin exacte à confirmer
 ☐ Photos d'enfants : uniquement avec l'accord écrit des parents
 
 ---
@@ -248,7 +270,8 @@ Rien sur le site actuel. ☐ Luca choisit 4 à 6 avis Google (prénom + initiale
 > Les horaires sont fixes, les cours varient d'une semaine à l'autre pour travailler toutes les qualités physiques. Réservez votre place directement ci-dessous.
 > *[widget SuperSaaS]*
 
-☐ Lien SuperSaaS à recevoir (planning Small Group uniquement)
+☑ Lien SuperSaaS (Small Group uniquement) : https://www.supersaas.fr/schedule/Mycoachin/SMALL_GROUP_TRAINING
+☐ Aerial Circus : visible dans ce planning ? À vérifier avec Luca
 
 ---
 
@@ -264,7 +287,9 @@ Rien sur le site actuel. ☐ Luca choisit 4 à 6 avis Google (prénom + initiale
 >
 > **WhatsApp** · **Téléphone** · **Formulaire** (nom, e-mail ou téléphone, message)
 > **Adresse** : La Jonnaire, Chemin du Pissot 2, 1847 Rennaz
-> **Accès** : zone industrielle de la Jonnaire, à proximité de Villeneuve et de la sortie d'autoroute A9. En voiture, à vélo ou en transports publics. ✎ parking et arrêt le plus proche à compléter par Luca
+> **Accès** : zone industrielle de La Jonnaire, à proximité de Villeneuve et de la sortie d'autoroute A9.
+> *En voiture* — Personal Training et Duo Training : places de parc gratuites devant le studio. Small Group : merci de privilégier les places autorisées aux alentours, celles devant le studio étant limitées.
+> *En transports publics* — Arrêt de bus au centre commercial Coop Riviera de Rennaz, puis à pied.
 > *[image du plan, ouvre Google Maps au clic]* · *Bouton* : Calculer mon itinéraire
 
 ---
@@ -281,7 +306,7 @@ Rien sur le site actuel. ☐ Luca choisit 4 à 6 avis Google (prénom + initiale
 
 ## Confidentialité et mentions légales
 
-Le texte actuel est le modèle WordPress par défaut (commentaires, Gravatar…) et cite une société « Onesolutions ». **Réécrit pour la nLPD** : projet dans [confidentialite.md](confidentialite.md), à valider par Luca. Mentions légales : encore à rédiger.
+Le texte actuel est le modèle WordPress par défaut (commentaires, Gravatar…) et cite une société « Onesolutions ». **Réécrit pour la nLPD** : projet dans [confidentialite.md](confidentialite.md), à valider par Luca. Mentions légales : encore à rédiger (raison individuelle Luca Morelli, IDE CHE-255.932.316 ; statut TVA à confirmer).
 
 ---
 
@@ -319,6 +344,7 @@ Le texte actuel est le modèle WordPress par défaut (commentaires, Gravatar…)
 
 ## À ne pas reprendre
 
+- **Aerial Circus** : le cours existe, mais Luca ne le veut pas sur le site.
 - **Yoga aérien** : texte de la page Small Group et fiche du planning (cours du mercredi 18 h 30).
 - **Lila** et **Diego** : n'apparaissent pas sur le site (pas de grille d'équipe, pattern prévu si un coach arrive).
 - **Herbalife** : probablement le bloc « En vente chez nous ».

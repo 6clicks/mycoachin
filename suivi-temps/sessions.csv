@@ -7,4 +7,11 @@ Date;Début;Fin;Durée (h);Lot du devis;Tâche
 2026-12-27;10:29;10:32;0.04;1. Cadrage et graphisme;Figma : v3.1 et menu alignés sur les textes et tarifs validés par Luca
 2026-12-27;14:09;14:11;0.02;1. Cadrage et graphisme;Figma : finition des cartes prestations de John
 2026-12-27;14:30;14:49;0.32;1. Cadrage et graphisme;Figma : styles Titres/Carte, gris pâle, version 3 colonnes et survols des cartes
-2026-12-27;15:24;15:52;0.47;1. Cadrage et graphisme;Figma : page Small Group et maquette du planning SuperSaaS, étude API SuperSaaS, questionnaire Luca mis à jour
+2026-12-27;15:24;16:49;1.42;1. Cadrage et graphisme;Figma : page Small Group et pages cours, planning SuperSaaS, questionnaire Luca, logos, composants hero, pied de page, CTA, bouton flottant, page Coaching, motif carrés animé
+2026-12-27;19:58;20:22;0.41;1. Cadrage et graphisme;Figma : réponses du 2e formulaire de Luca (prix PT, 7 cours Small Group, cartes, pied de page, slogan)
+2026-12-27;20:46;21:59;1.21;1. Cadrage et graphisme;Figma : en-têtes des pages intérieures style hero, sommaires à ancres, pictogrammes trait fin, pied de page en composant, modales contact et itinéraire, motif carrés (tailles en variables, fondus)
+2026-12-28;08:43;09:24;0.69;1. Cadrage et graphisme;Figma : section « Aussi chez My Coach’in » du Coaching, bouton « Demander nos formules », sections en composants avec variantes de fond (noir, anthracite, clair, gris pâle, or), style de bouton sur fond or
+2026-12-28;17:53;18:06;0.23;1. Cadrage et graphisme;Mail à Luca pour lui présenter la maquette et présentation HTML de la maquette (12 pages)
+2026-12-28;19:20;19:27;0.11;1. Cadrage et graphisme;Figma : page Prototype, liens du menu, des boutons et du pied de page, fenêtres Contact, Itinéraire et Planning
+2026-12-29;10:06;10:14;0.13;1. Cadrage et graphisme;Présentation et mail à Luca passés au tutoiement, mail autour de la vidéo, document des textes du site à relire par Luca
+2026-12-29;18:08;18:54;0.77;1. Cadrage et graphisme;Figma mobile : menu mobile (accordéon Coaching et Cours), accueil, Small Group et Coaching en 390 px, volets Contact, Itinéraire et Planning, lien Cours ajouté au menu desktop

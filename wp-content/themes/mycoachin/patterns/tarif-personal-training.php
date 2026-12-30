@@ -15,16 +15,16 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"prix"} -->
-<p class="prix">120 CHF</p>
+<p class="prix">Dès 120 CHF</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"prix-unite"} -->
-<p class="prix-unite">La séance de 60 minutes</p>
+<p class="prix-unite">La séance de 60 minutes, avec le forfait de 10 séances (1’200 CHF) · à l’unité : 130 CHF</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons -->
 <div class="wp-block-buttons"><!-- wp:button {"className":"is-style-outline"} -->
-<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/contact/">Découvrez nos formules</a></div>
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/contact/">Demander nos formules</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group -->
