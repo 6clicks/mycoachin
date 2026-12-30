@@ -11,7 +11,7 @@ Langue du site, du code commenté et des messages de commit : **français**.
 - Positionnement **premium** du studio.
 - Prise de contact facile : WhatsApp, téléphone, formulaire court.
 - Réservation directe via **SuperSaaS**.
-- **Luca doit pouvoir modifier** textes, tarifs, photos et nouveautés sans casser la mise en page.
+- **Luca doit pouvoir modifier** textes, tarifs, photos et annonces sans casser la mise en page.
 - Mobile d'abord, chargement rapide.
 
 ## Environnement
@@ -23,29 +23,33 @@ Langue du site, du code commenté et des messages de commit : **français**.
   - `wp-content/themes/mycoachin/` — thème bloc (theme.json, templates, parts, patterns)
   - `wp-content/plugins/image-a-gratter/` — effet « image à gratter » (voir plus bas)
 
-## Arborescence (12 pages)
+## Arborescence (2 niveaux, décidé par John le 30.12.2026)
 
-Menu : **Accueil · Le studio · Coaching ▸ · Cours · Planning · Contact · Réserver** (desktop : 3 liens de chaque côté du logo ; « Cours » mène à la liste des cours de la page Small Group, décidé par John le 29.12.2026). Desktop le plus simple possible : « Cours » est un lien simple, sans menu déroulant. Mobile : menu plein écran en accordéon, Coaching et Cours se déplient (Cours : les 7 cours, chacun vers sa section de Small Group).
+**Deux niveaux seulement** : pas de sous-pages pour Personal Training, Kids & Teens ni Nutrition. Leur détail est dans la page Coaching, une section chacun, avec une ancre.
 
-**Pas de page Tarifs** (demande de Luca, 27.12.2026) : les prix sont dans les pages des prestations.
+Menu : **Accueil · Le studio · Coaching ▸ · Cours · Planning · Contact · Réserver** (desktop : 3 liens de chaque côté du logo ; « Cours » mène à la page des cours Small Group, décidé par John le 29.12.2026). Desktop le plus simple possible : « Cours » est un lien simple, sans menu déroulant. Mobile : menu plein écran en accordéon, Coaching et Cours se déplient (Coaching : ancres vers ses sections ; Cours : les 7 cours, chacun vers sa section de la page Cours).
+
+**Pas de page Tarifs** (demande de Luca, 27.12.2026) : les prix sont dans les sections des prestations.
 
 - **Accueil** : hero « image à gratter » + accroche, activités / coaching, section Nutripure, avis clients, séance découverte.
-- **Le studio** : Luca, approche, les 2 espaces. Ouvert en 2014, 300 m² sur deux niveaux. (**Lila et Diego n'apparaissent pas sur le site** ; on garde seulement leurs e-mails et leurs séances dans SuperSaaS. Pas de grille d'équipe, mais prévoir un pattern réutilisable si un coach arrive.)
-- **Coaching** (page d'ensemble) avec sous-pages :
+- **Le studio** : introduction, une section par étage (**rez : Small Groups ; étage : coaching personnalisé, espace nutrition Nutripure, vestiaires**), Luca, séance découverte. Ouvert en 2014, 300 m² sur deux niveaux. (**Lila et Diego n'apparaissent pas sur le site** ; on garde seulement leurs e-mails et leurs séances dans SuperSaaS. Pas de grille d'équipe, mais prévoir un pattern réutilisable si un coach arrive.)
+- **Coaching** : une seule page, une section par prestation, avec ancre :
   - Personal Training (séance 60 min, forfaits PT, Duo Training)
-  - Small Group, 7 cours en 2027 : HBX Round, HBX Boxing, HBX Move, HBX Fusion, Circuit Training, Athletiks, Athletiks Force (Round et Fusion sont deux cours différents). **Aerial Circus existe mais n'apparaît pas sur le site.**
-  - Kids & Teens (une page, mais **deux cours distincts** : Kids 8–14 ans, mercredi 13h30–14h15 ; Teens 14–18 ans, mercredi 17h30–18h15)
+  - Small Group (résumé, renvoie vers la page Cours)
+  - Kids & Teens (**deux cours distincts** : Kids 8–14 ans, mercredi 13h30–14h15 ; Teens 14–18 ans, mercredi 17h30–18h15)
   - Nutrition et récupération (espace **Nutripure**)
-  - (plus tard) Physiothérapie : page en brouillon, publiée seulement quand le partenariat est confirmé
-- **Planning** (widget SuperSaaS, Small Group uniquement : l'agenda PT reste interne) · **Contact** (WhatsApp, téléphone, formulaire, adresse, carte, accès)
-- Hors menu : **Nouveautés** (articles natifs renommés, pas de blog lourd), **Confidentialité**, **Mentions légales**
+  - (plus tard) Physiothérapie : section ajoutée seulement quand le partenariat est confirmé
+- **Cours** (page Small Group) : 7 cours en 2027 : HBX Round, HBX Boxing, HBX Move, HBX Fusion, Circuit Training, Athletiks, Athletiks Force (Round et Fusion sont deux cours différents). **Aerial Circus existe mais n'apparaît pas sur le site.**
+- **Planning** (widget SuperSaaS, Small Group uniquement : l'agenda PT reste interne) et **Contact** (WhatsApp, téléphone, formulaire, adresse, carte, accès) : **pas de maquette de page à part** (décidé par John le 30.12.2026). Un seul pattern par contenu, affiché en modale depuis le menu (volet sur mobile), et en page à l'URL directe (`/contact/`, `/planning/`) avec l'en-tête et le pied de page habituels : anciens liens et redirections 301, SEO local, lien partageable. Même principe pour l'itinéraire.
+- Hors menu : **Confidentialité**, **Mentions légales**.
+- **Pas de blog ni de page Nouveautés** (décidé par John le 30.12.2026) : les annonces passent par une **section Annonce sur l'accueil, juste avant Luca**, que Luca active ou désactive (plugin maison `annonce`, voir plus bas). Pas de modale à l'arrivée.
 
 Pied de page : **Julbo, Ortovox, Jardins de la santé (JASA)** = produits en vente au studio, très secondaires (petite mention « En vente au studio », pas de mise en avant) · `© {année} My Coach'in` dynamique · « Réalisation 6clicks ».
 **Herbalife est retiré.** Le **yoga (aérien) est retiré** partout, y compris dans les `<title>`.
 
 ## Tarifs 2027 (2e formulaire de Luca, 27.12.2026)
 
-**Seuls les prix de ce tableau sont publiés**, chacun dans la page de sa prestation :
+**Seuls les prix de ce tableau sont publiés**, chacun dans la section de sa prestation :
 
 | Prestation | Prix mis en avant | Précision visible à côté | Pattern |
 | --- | --- | --- | --- |
@@ -98,6 +102,17 @@ Lien, sections (nœuds Figma) et **liste des corrections à faire** : `contenus/
 - Conformité **nLPD** (Suisse) : politique de confidentialité, mentions légales, consentement si nécessaire (la carte est une image cliquable : pas de consentement).
 - Performance : images WebP aux bonnes tailles, `fetchpriority="high"` sur le hero, vidéos courtes compressées, pas de JS inutile.
 - Accessibilité : contrastes AA, focus visibles, cibles de 44 px, `prefers-reduced-motion` respecté.
+
+## Plugin maison : `annonce` (à créer)
+
+Section « Annonce » de l'accueil, placée juste avant la section Luca. Décidé par John le 30.12.2026.
+
+- Contenu : petit titre (« Annonce » par défaut), titre, texte court (2–3 lignes), image facultative, bouton facultatif (libellé + lien).
+- Case « Afficher l'annonce » + **date de fin facultative** : passé cette date, l'annonce disparaît seule. Désactivée ou expirée : rien n'est rendu (pas de section vide).
+- Édition simple pour Luca, sans toucher au template : écran **Réglages › Annonce** (ou bloc dynamique `mycoachin/annonce` placé dans `templates/front-page.html`, qui lit ces réglages).
+- Rendu côté serveur (bloc dynamique), pas de JS. Style via les tokens `theme.json`, variante sombre de la DA.
+- Plus tard, si besoin : option « bandeau » (fine ligne au-dessus du menu) qui reprend le même contenu.
+- Penser à ajouter `!/wp-content/plugins/annonce/` au `.gitignore`.
 
 ## Plugin maison : `image-a-gratter` (v1.1)
 
