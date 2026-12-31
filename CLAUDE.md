@@ -39,8 +39,8 @@ Menu : **Accueil · Le studio · Coaching ▸ · Cours · Planning · Contact ·
   - Kids & Teens (**deux cours distincts** : Kids 8–14 ans, mercredi 13h30–14h15 ; Teens 14–18 ans, mercredi 17h30–18h15)
   - Nutrition et récupération (espace **Nutripure**)
   - (plus tard) Physiothérapie : section ajoutée seulement quand le partenariat est confirmé
-- **Cours** (page Small Group) : 7 cours en 2027 : HBX Round, HBX Boxing, HBX Move, HBX Fusion, Circuit Training, Athletiks, Athletiks Force (Round et Fusion sont deux cours différents). **Aerial Circus existe mais n'apparaît pas sur le site**, sauf dans le planning.
-- **Planning** (planning SuperSaaS `SMALL_GROUP_TRAINING` : **tous ses cours sont affichés**, y compris Aerial Circus et ceux de Lila et Diego, qui terminent en juin 2027, mais **sans nom de coach** : retirer « (LUCA) », « (LILA) », « (DIEGO) » des intitulés — décidé par John le 31.12.2026 ; l'agenda PT reste interne) et **Contact** (WhatsApp, téléphone, formulaire, adresse, carte, accès) : **pas de maquette de page à part** (décidé par John le 30.12.2026). Un seul pattern par contenu, affiché en modale depuis le menu (volet sur mobile), et en page à l'URL directe (`/contact/`, `/planning/`) avec l'en-tête et le pied de page habituels : anciens liens et redirections 301, SEO local, lien partageable. Même principe pour l'itinéraire.
+- **Cours** (page Small Group) : 7 cours en 2027 : HBX Round, HBX Boxing, HBX Move, HBX Fusion, Circuit Training, Athletiks, Athletiks Force (Round et Fusion sont deux cours différents). **Aerial Circus et Vélo Club Vevey existent mais n'apparaissent que dans le planning** (pas de section pour le vélo pour l'instant, décidé par John le 31.12.2026).
+- **Planning** (planning SuperSaaS `SMALL_GROUP_TRAINING` : **tous ses cours sont affichés**, y compris Aerial Circus, Vélo Club Vevey et ceux de Lila et Diego, qui terminent en juin 2027, mais **sans nom de coach** : retirer « (LUCA) », « (LILA) », « (DIEGO) » des intitulés — décidé par John le 31.12.2026 ; l'agenda PT reste interne) et **Contact** (WhatsApp, téléphone, formulaire, adresse, carte, accès) : **pas de maquette de page à part** (décidé par John le 30.12.2026). Un seul pattern par contenu, affiché en modale depuis le menu (volet sur mobile), et en page à l'URL directe (`/contact/`, `/planning/`) avec l'en-tête et le pied de page habituels : anciens liens et redirections 301, SEO local, lien partageable. Même principe pour l'itinéraire.
 - Hors menu : **Confidentialité**, **Mentions légales**.
 - **Pas de blog ni de page Nouveautés** (décidé par John le 30.12.2026) : les annonces passent par une **section Annonce sur l'accueil, juste avant Luca**, que Luca active ou désactive (plugin maison `annonce`, voir plus bas). Pas de modale à l'arrivée.
 
@@ -150,12 +150,12 @@ Style **« À gratter »** sur le bloc **Bannière** (`core/cover`), plus un rac
 ## En attente côté client (Luca)
 
 À clarifier :
-- Statut TVA.
-- Carte de 10 Kids & Teens, valable « l'année scolaire » : date de fin exacte, et cas d'une carte achetée au printemps.
+- Taille des Small Groups : le site annonce « 6 personnes au maximum », SuperSaaS ouvre 10 places dans la plupart des cours.
+- Parrainage annoncé dans SuperSaaS (une séance ou un T-shirt offert) : toujours valable, et à mettre sur le site ?
 
 À recevoir :
 - Clé API SuperSaaS (réponse vide dans le formulaire ; formule payante). Jamais dans Git.
-- Textes de HBX Boxing (et sa différence avec HBX Round), Circuit Training, Athletiks, Athletiks Force.
+- Validation des textes HBX Boxing, Circuit Training, Athletiks et Athletiks Force (proposés d'après les descriptions SuperSaaS, dans `contenus/textes-site.md`).
 - Visuels Nutripure (logos reçus le 27.12.2026, dans `assets/images/nutripure/`) ; kit HBX (indiqué « Envoyé », réception et droits à vérifier).
 - Validation des 6 avis Google proposés par John, et accord des personnes.
 
@@ -166,6 +166,8 @@ Demandes de Luca pour la suite (2e formulaire, périmètre à définir) :
 - Prestations santé : physiothérapie, réathlétisation, longévité.
 
 Réglé :
+- 31.12.2026 : les cours restent les mêmes en 2027, Vélo Club Vevey compris.
+- 31.12.2026 : **pas de TVA** (non assujetti). Carte de 10 Kids & Teens : valable jusqu'à la fin de l'année scolaire, avec souplesse au cas par cas selon l'enfant (service premium).
 - 31.12.2026 : abonnés Small Group, pénalité de 35 CHF dès le 2e manquement sur 30 jours glissants. **Uniquement dans les conditions générales**, pas ailleurs sur le site.
 - 20.12.2026 : accès au domaine et à Infomaniak reçus ; logo d'origine reçu ; **les e-mails migrent avec le site chez AlpHosting**.
 - 27.12.2026 : adresses lila@ et diego@ à **recréer chez AlpHosting** et garder actives. Dès le 01.06.2027 : accès coupés, redirection vers luca@mycoachin.ch et réponse automatique ; suppression vers le 01.12.2027.

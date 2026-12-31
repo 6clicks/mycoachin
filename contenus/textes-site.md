@@ -59,7 +59,7 @@ Fichier de travail pour la refonte 2027 : textes du site actuel, propositions r�
 > Seul avec Luca, en petit groupe ou en famille : chaque formule part d'un bilan et suit vos objectifs.
 >
 > - **Personal Training** : une heure rien que pour vous : bilan, programme sur mesure et suivi précis.
-> - **Small Group** : HBX Round, Boxing et Move : l'énergie du groupe, l'œil du coach. 6 personnes au maximum.
+> - **Small Group** : 7 cours, HBX, Circuit Training et Athletiks : l'énergie du groupe, l'œil du coach. 6 personnes au maximum.
 > - **Kids & Teens** : deux cours, un pour les enfants, un pour les ados. Bouger, se dépasser et prendre confiance.
 > - **Nutrition et récupération** : l'espace Nutripure pour compléter l'entraînement et mieux récupérer.
 
@@ -188,9 +188,29 @@ Rien sur le site actuel. ☐ John propose 6 avis Google variés (coaching, résu
 ☑ Texte fourni par Luca. Round et Fusion sont deux cours différents.
 
 **Circuit Training, Athletiks, Athletiks Force**
-> ✎ Textes à recevoir de Luca.
 
-☐ HBX Boxing : texte à valider, en précisant la différence avec HBX Round
+**Actuel — Circuit Training** (SuperSaaS)
+> Entrainement fonctionnel de haute intensité et de courte durée, qui permet de développer votre performance globale, par un travail fonctionnel équilibré pour une meilleure harmonie. Cette méthode d'entraînement permet d'associer un travail sur le plan cardio-vasculaire et un renforcement musculaire au sein de la même séance. Le Cross Training vous permettra d'améliorer votre condition physique : une plus grande endurance, résistance, force, vitesse, coordination et agilité.
+
+**Proposition — Circuit Training**
+> Un entraînement fonctionnel court et intense, qui associe cardio et renforcement musculaire dans la même séance. Pour gagner en endurance, en force, en vitesse, en coordination et en agilité.
+
+**Actuel — Athletiks** (SuperSaaS)
+> Un entraînement explosif inspiré des courses HYROX, combinant course à pied et exercices fonctionnels pour booster ton endurance, ta force et ta puissance. Alternance de cardio et de stations d'effort.
+
+**Proposition — Athletiks**
+> Un entraînement explosif inspiré des courses HYROX : la course à pied alterne avec des stations d'exercices fonctionnels. Pour développer votre endurance, votre force et votre puissance.
+
+**Actuel — Athletiks Force** (SuperSaaS)
+> Cours axé renforcement et technique. On apprend à bouger avec une bonne technique, à développer sa force et à préserver sa masse musculaire. Idéal pour progresser durablement et construire une base qui se transfère à nos autres cours.
+
+**Proposition — Athletiks Force**
+> Un cours axé sur le renforcement et la technique. Vous apprenez à bien exécuter les mouvements, à développer votre force et à préserver votre masse musculaire. Une base solide, utile dans tous nos autres cours.
+
+☑ Textes d'origine : descriptions du planning SuperSaaS, relevées le 31.12.2026
+☐ Propositions Circuit Training, Athletiks, Athletiks Force et HBX Boxing : à valider par Luca
+☑ Différence Boxing / Round, d'après SuperSaaS : Boxing = sports de combat, poings **et** pieds ; Round = boxe anglaise, poings seulement, en rounds
+☐ Nombre de places : le site annonce 6 personnes au maximum, SuperSaaS en ouvre 10 dans la plupart des cours. À clarifier avec Luca
 
 **HBX Move** (texte de Luca)
 > Un entraînement fonctionnel complet : renforcement, cardio, mobilité et coordination. Tout le corps travaille, à une intensité adaptée à votre niveau.
@@ -201,7 +221,7 @@ Rien sur le site actuel. ☐ John propose 6 avis Google variés (coaching, résu
 **Tarif** : 35 CHF / séance · Carte de 5 séances : 175 CHF, valable 3 mois · Abonnements illimités sur demande · *Bouton* : Demander nos formules
 
 ☑ Uniquement par carte, pas de séance à l'unité
-☑ Cours 2027 sur le site : HBX Round, HBX Boxing, HBX Move, HBX Fusion, Circuit Training, Athletiks, Athletiks Force. Aerial Circus existe mais n'apparaît pas sur le site.
+☑ Cours 2027 sur le site : HBX Round, HBX Boxing, HBX Move, HBX Fusion, Circuit Training, Athletiks, Athletiks Force. Aerial Circus et Vélo Club Vevey existent mais n'apparaissent que dans le planning (pas de section vélo pour l'instant).
 ☑ Les Mills GRIT et Cross Training : non cochés par Luca, à retirer
 
 ---
@@ -227,7 +247,7 @@ Rien sur le site actuel. ☐ John propose 6 avis Google variés (coaching, résu
 
 ☑ Âges, contenus, horaires et tarif reçus de Luca
 ☑ Uniquement par carte, pas de séance à l'unité
-☐ Carte de 10 valable l'année scolaire : date de fin exacte à confirmer
+☑ Carte de 10 valable jusqu'à la fin de l'année scolaire, avec souplesse au cas par cas (31.12.2026)
 ☐ Photos d'enfants : uniquement avec l'accord écrit des parents
 
 ---
@@ -271,7 +291,7 @@ Rien sur le site actuel. ☐ John propose 6 avis Google variés (coaching, résu
 > *[widget SuperSaaS]*
 
 ☑ Lien SuperSaaS (Small Group uniquement) : https://www.supersaas.fr/schedule/Mycoachin/SMALL_GROUP_TRAINING
-☐ Aerial Circus : visible dans ce planning ? À vérifier avec Luca
+☑ Le planning affiche tous les cours de SuperSaaS, y compris Aerial Circus, Vélo Club Vevey et les cours de Lila et Diego, sans nom de coach dans les intitulés (John, 31.12.2026)
 
 ---
 
@@ -344,7 +364,7 @@ Le texte actuel est le modèle WordPress par défaut (commentaires, Gravatar…)
 
 ## À ne pas reprendre
 
-- **Aerial Circus** : le cours existe, mais Luca ne le veut pas sur le site.
+- **Aerial Circus** : le cours existe, mais Luca ne le veut pas sur le site (exception : le planning, qui affiche tous les cours).
 - **Yoga aérien** : texte de la page Small Group et fiche du planning (cours du mercredi 18 h 30).
 - **Lila** et **Diego** : n'apparaissent pas sur le site (pas de grille d'équipe, pattern prévu si un coach arrive).
 - **Herbalife** : probablement le bloc « En vente chez nous ».

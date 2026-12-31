@@ -23,7 +23,7 @@ Le contenu des cours et le planning peuvent évoluer. Le studio peut annuler ou 
 
 ## 3. Formules et tarifs
 
-Les tarifs de référence sont publiés sur le site. Le prix de chaque formule est communiqué au client avant la conclusion du contrat. Les prix s'entendent en francs suisses, [TVA comprise / non assujetti à la TVA].
+Les tarifs de référence sont publiés sur le site. Le prix de chaque formule est communiqué au client avant la conclusion du contrat. Les prix s'entendent en francs suisses. Le studio n'est pas assujetti à la TVA.
 
 | Formule | Durée | Conditions |
 | --- | --- | --- |
@@ -31,11 +31,13 @@ Les tarifs de référence sont publiés sur le site. Le prix de chaque formule e
 | **Liberté** — illimité mensuel | Mois par mois | Résiliable pour la fin du mois en cours, sans préavis ; tout mois commencé est dû |
 | **Engagement** — illimité 12 mois | 12 mois fermes | Voir art. 6 |
 | Personal Training et Duo, forfaits | Dès la date d'achat : 5 séances, 3 mois ; 10 séances, 6 mois ; 20 séances, 9 mois ; 40 séances, 12 mois | Prolongation : voir ci-dessous |
-| Kids, Teens — carte 10 séances | Valable l'année scolaire [date de fin à préciser] | Nominative et non transférable |
+| Kids, Teens — carte 10 séances | Valable jusqu'à la fin de l'année scolaire en cours (calendrier vaudois) ; prolongation : voir ci-dessous | Nominative et non transférable |
 
 Les cartes et abonnements sont personnels. Chaque participant dispose de son propre compte de réservation et de sa propre formule.
 
 La validité d'un forfait Personal Training ou Duo peut être prolongée exceptionnellement en cas de maladie, d'accident ou de grossesse, sur présentation d'un certificat médical. Toute autre demande de prolongation est soumise à l'accord du studio.
+
+Pour les cartes Kids et Teens, le studio peut prolonger la validité au-delà de l'année scolaire, selon la situation de l'enfant, notamment lorsque la carte a été achetée en cours d'année.
 
 La séance d'essai et le bilan personnalisé offerts sont réservés aux nouveaux clients, une fois par personne, sur rendez-vous et sans engagement.
 
@@ -101,10 +103,7 @@ Le droit suisse est applicable. Le for est à [Aigle (district d'Aigle, canton d
 
 ---
 
-### À décider avec Luca
-
-- [ ] Statut TVA
-- [ ] Carte 10 séances Kids & Teens : date de fin exacte de l'année scolaire, et cas d'une carte achetée au printemps
+Réglé le 31.12.2026 : pas de TVA ; carte Kids & Teens valable jusqu'à la fin de l'année scolaire, avec souplesse au cas par cas (service premium).
 
 Réglé le 31.12.2026 (réponses de Luca, pénalité confirmée par John) : IDE, validité de la carte 5 séances et des forfaits PT et Duo, manquements des abonnés, résiliation anticipée, frais de rappel, retard au cours.
 
