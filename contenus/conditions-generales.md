@@ -6,7 +6,7 @@
 
 ## 1. Champ d'application
 
-Les présentes conditions générales (CG) régissent les relations entre **My Coach'in**, raison individuelle de Luca Morelli, La Jonnaire, Chemin du Pissot 2, 1847 Rennaz, [n° IDE CHE-…] (ci-après « le studio »), et toute personne qui achète une prestation (ci-après « le client »).
+Les présentes conditions générales (CG) régissent les relations entre **My Coach'in**, raison individuelle de Luca Morelli, La Jonnaire, Chemin du Pissot 2, 1847 Rennaz, IDE CHE-255.932.316 (ci-après « le studio »), et toute personne qui achète une prestation (ci-après « le client »).
 
 En achetant une carte, un abonnement ou une séance, le client accepte les présentes CG.
 
@@ -27,13 +27,15 @@ Les tarifs de référence sont publiés sur le site. Le prix de chaque formule e
 
 | Formule | Durée | Conditions |
 | --- | --- | --- |
-| **Flexibilité** — carte 5 séances | Valable 3 mois dès [l'achat / le premier passage] | Nominative et non transférable |
+| **Flexibilité** — carte 5 séances | Valable 3 mois dès le premier passage | Nominative et non transférable |
 | **Liberté** — illimité mensuel | Mois par mois | Résiliable pour la fin du mois en cours, sans préavis ; tout mois commencé est dû |
 | **Engagement** — illimité 12 mois | 12 mois fermes | Voir art. 6 |
-| Personal Training, forfaits PT, Duo | Selon forfait | Validité : [X mois] |
-| Kids, Teens — carte 10 séances | Validité : [X mois] | Nominative et non transférable |
+| Personal Training et Duo, forfaits | Dès la date d'achat : 5 séances, 3 mois ; 10 séances, 6 mois ; 20 séances, 9 mois ; 40 séances, 12 mois | Prolongation : voir ci-dessous |
+| Kids, Teens — carte 10 séances | Valable l'année scolaire [date de fin à préciser] | Nominative et non transférable |
 
 Les cartes et abonnements sont personnels. Chaque participant dispose de son propre compte de réservation et de sa propre formule.
+
+La validité d'un forfait Personal Training ou Duo peut être prolongée exceptionnellement en cas de maladie, d'accident ou de grossesse, sur présentation d'un certificat médical. Toute autre demande de prolongation est soumise à l'accord du studio.
 
 La séance d'essai et le bilan personnalisé offerts sont réservés aux nouveaux clients, une fois par personne, sur rendez-vous et sans engagement.
 
@@ -44,20 +46,21 @@ Le studio peut modifier ses tarifs. Les prix déjà payés et les abonnements en
 - Cartes et séances : payables [à l'achat, avant la première utilisation].
 - Abonnements : payables au début de chaque période mensuelle ; l'ordre permanent bancaire est recommandé.
 - Moyens de paiement : TWINT, virement bancaire ou espèces au studio.
-- En cas de retard de paiement, le studio peut suspendre l'accès aux cours jusqu'au règlement. [Frais de rappel : CHF X dès le 2e rappel.]
+- En cas de retard de paiement, le premier rappel est gratuit. Dès le deuxième, des frais administratifs de 20 CHF sont facturés par rappel. Si le non-paiement persiste, le studio peut suspendre les nouvelles réservations jusqu'à la régularisation.
 
 ## 5. Réservation et annulation
 
 - Les cours en small group se réservent en ligne (SuperSaaS), jusqu'à 1 heure avant le début du cours et selon les places disponibles.
-- **Small group** : annulation gratuite jusqu'à 5 heures avant le cours, dans SuperSaaS. Au-delà, ou en cas d'absence non annoncée, la séance est décomptée de la carte. [Abonnés : conséquence à définir.]
+- **Small group** : annulation gratuite jusqu'à 5 heures avant le cours, dans SuperSaaS. Au-delà, ou en cas d'absence non annoncée, la séance est décomptée de la carte.
+- **Small group, abonnements illimités (Liberté et Engagement)** : une annulation moins de 5 heures avant le cours ou une absence non annoncée compte comme un manquement. Un premier manquement est toléré sur une période glissante de 30 jours. Dès le deuxième, une pénalité de 35 CHF par séance est facturée en plus de l'abonnement. Le studio peut accorder une dérogation en cas de circonstances exceptionnelles justifiées.
 - **Personal training et Duo Training** : annulation ou report gratuit jusqu'à 24 heures avant la séance. Au-delà, ou en cas d'absence non annoncée, la séance est facturée en entier ou décomptée du forfait.
-- Un retard de plus de [10 minutes] peut entraîner le refus de l'accès au cours, pour des raisons de sécurité (échauffement).
+- Le client se présente au studio 5 à 10 minutes avant le début du cours. Un retard de 5 minutes au maximum est toléré, sous réserve de l'accord du coach. Au-delà, pour des raisons de sécurité et de qualité de l'échauffement, le coach peut refuser l'accès au cours ; la séance est alors traitée comme une absence non annoncée.
 
 ## 6. Abonnement Engagement (12 mois)
 
 - L'abonnement est conclu pour **12 mois fermes** et payé chaque mois. Ce paiement échelonné ne donne pas droit à une résiliation mensuelle : le client doit la totalité des mensualités, même s'il ne vient pas, sous réserve des exceptions légales et contractuelles.
 - **Suspension** : en cas d'accident, de maladie ou de grossesse, sur présentation d'un certificat médical attestant l'impossibilité de pratiquer une activité physique, l'abonnement est suspendu et prolongé d'autant. Pas de suspension pour vacances, déplacements professionnels ou absences personnelles.
-- **Résiliation anticipée** : possible pour justes motifs (déménagement à plus de [30 km], incapacité durable attestée par certificat médical), avec [un préavis d'un mois / des frais de CHF X].
+- **Résiliation anticipée** : possible à titre exceptionnel, avec un préavis d'un mois et sur présentation d'un justificatif, notamment en cas de déménagement durable à plus de 50 km du studio. En cas d'incapacité médicale temporaire, la suspension est privilégiée. Le droit à une résiliation immédiate pour juste motif demeure réservé, notamment en cas d'incapacité médicale durable, dûment justifiée, qui rend impossible la poursuite de l'abonnement. Les vacances, le manque de disponibilité ou une perte de motivation ne sont pas des motifs de résiliation anticipée.
 - **À l'échéance** : l'abonnement prend fin automatiquement, sans renouvellement tacite. Le studio contacte le client 30 jours avant l'échéance pour lui proposer la suite. Tout renouvellement ou changement de formule demande l'accord du client.
 
 ## 7. Santé et sécurité
@@ -100,12 +103,9 @@ Le droit suisse est applicable. Le for est à [Aigle (district d'Aigle, canton d
 
 ### À décider avec Luca
 
-- [ ] N° IDE et statut TVA
-- [ ] Carte 5 séances : les 3 mois courent dès l'achat ou dès le premier passage ?
-- [ ] Carte 10 séances Kids & Teens : validité
-- [ ] Forfaits PT et Duo : validité
-- [ ] Small group : annulation tardive ou absence d'un abonné
-- [ ] Engagement : conditions de résiliation anticipée
-- [ ] Frais de rappel, retard maximal au cours
+- [ ] Statut TVA
+- [ ] Carte 10 séances Kids & Teens : date de fin exacte de l'année scolaire, et cas d'une carte achetée au printemps
+
+Réglé le 31.12.2026 (réponses de Luca, pénalité confirmée par John) : IDE, validité de la carte 5 séances et des forfaits PT et Duo, manquements des abonnés, résiliation anticipée, frais de rappel, retard au cours.
 
 Réglé le 27.12.2026 : forme juridique, cartes nominatives, préavis Liberté, paiement, suspension et fin de l'Engagement, délais d'annulation, moyens de paiement. Ne pas écrire ici le prix de Liberté ni d'Engagement : Luca ne veut pas les publier.
